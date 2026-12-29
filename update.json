@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "1.21",
-  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.21/oberon-1.21.apk",
-  "sha256": "5ec4f0df5958b73235dcb0bcfcb1bc1e4485d07f23c1cf2b600eb4dc404d16d3",
-  "notes": "Clearing a message can be undone. Steps reads as \"N steps\", stats flip every 15 seconds, and the open Tasks card says when each task is due."
+  "versionCode": 15,
+  "versionName": "1.22",
+  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.22/oberon-1.22.apk",
+  "sha256": "e417296b9fa51c7a196324d75c4da0be82ac6e126eafb33d101dea23f3fa13f5",
+  "notes": "Check for updates is in the home press-and-hold menu. All of today's upcoming events show. Shorter times: \"in 3 days\", \"in 20 min\". Stats flip every 10 seconds."
 }
