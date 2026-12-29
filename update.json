@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "1.10",
-  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.10/oberon-1.10.apk",
-  "sha256": "64569e601b151b5f698af890273f31a2fca5e3bfc6f661a6e7c5b83dd9067e36",
-  "notes": "Choose your personal and work messaging apps. Step count is back as a stat, and stats now show in full, taking turns when they don't all fit. Notes and Tasks tabs swapped. Tighter app lists, and times on the Events and Tasks cards sit at the right."
+  "versionCode": 13,
+  "versionName": "1.20",
+  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.20/oberon-1.20.apk",
+  "sha256": "bac53e514df014e5fbde7267eb8b3acaf9c2b64214140e168f67a8f4a4d9e162",
+  "notes": "After each update, a home card lists what changed."
 }
