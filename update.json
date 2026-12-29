@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.7",
-  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.7/oberon-1.7.apk",
-  "sha256": "34a5c3d50c2bee631c88353efac154b54f8a2b5ffd8d793fbc39b64e1fe7376d",
-  "notes": "Message menu: Open and Turn into task are gone. Remind me now marks the message read, then unread again at the time you pick."
+  "versionCode": 10,
+  "versionName": "1.8",
+  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.8/oberon-1.8.apk",
+  "sha256": "4217787f1354c5aab44650158ab5d64212eb4eb151e69a2e28cad84450e92f36",
+  "notes": "Message menu: Dismiss is now Clear, and removes both unread and read messages from the hub."
 }
