@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "1.32",
-  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.32/oberon-1.32.apk",
-  "sha256": "7d631693db7ada0cf37d27ba5524f7c2d271d20a9e683b2c6c1ae6cfec1c5e52",
-  "notes": "Clearer section headings on Tasks & Notes: Today's Tasks, Upcoming Tasks, Completed Tasks, Pinned Notes and All Notes."
+  "versionCode": 19,
+  "versionName": "1.33",
+  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.33/oberon-1.33.apk",
+  "sha256": "33e760e1f6f037654754fd1829a60742d61db79e4e5f2102e8396396d4b41280",
+  "notes": "Mark as read now shows in the message menu for any unread message, including ones you marked unread."
 }
