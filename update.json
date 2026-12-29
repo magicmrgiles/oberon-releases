@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.4",
-  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.4/oberon-1.4.apk",
-  "sha256": "8ab777aa413b8dacbbc2d0ce0bef60cf07021078458db58b52f3a0fc3afcf50e",
-  "notes": "Redesigned home cards and pages, one Crimson Glass theme with light and dark colours, universal search, Manage apps, an Ask assistant button on the Car page, and fixes."
+  "versionCode": 7,
+  "versionName": "1.5",
+  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.5/oberon-1.5.apk",
+  "sha256": "bbd614424d2efcee174ba86cc0f4186877287e6cac178875ff68f8673850b929",
+  "notes": "Productivity is now Tasks & Notes. Each task can choose how many days before its due date it appears. Fixes inflated unread message counts after a restart."
 }
