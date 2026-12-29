@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.5",
-  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.5/oberon-1.5.apk",
-  "sha256": "bbd614424d2efcee174ba86cc0f4186877287e6cac178875ff68f8673850b929",
-  "notes": "Productivity is now Tasks & Notes. Each task can choose how many days before its due date it appears. Fixes inflated unread message counts after a restart."
+  "versionCode": 8,
+  "versionName": "1.6",
+  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.6/oberon-1.6.apk",
+  "sha256": "00181b8fc535cd51072b89bc231b63aadea78de3a488ea86ce0e00bac2203e59",
+  "notes": "The Notify me setting now shows a message only when the number is too large for the repeat."
 }
