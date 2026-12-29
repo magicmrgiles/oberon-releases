@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "1.31",
-  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.31/oberon-1.31.apk",
-  "sha256": "1fa38eedfc68f6aa3736f7dc983fed5ae808ca7403f80147f1b640c64c673cb1",
-  "notes": "Deleting a note can be undone. Press and hold a task's name in the open Tasks card to edit it. New icons for steps and the What's New card."
+  "versionCode": 18,
+  "versionName": "1.32",
+  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.32/oberon-1.32.apk",
+  "sha256": "7d631693db7ada0cf37d27ba5524f7c2d271d20a9e683b2c6c1ae6cfec1c5e52",
+  "notes": "Clearer section headings on Tasks & Notes: Today's Tasks, Upcoming Tasks, Completed Tasks, Pinned Notes and All Notes."
 }
