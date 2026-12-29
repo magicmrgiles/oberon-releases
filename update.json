@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "1.8",
-  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.8/oberon-1.8.apk",
-  "sha256": "4217787f1354c5aab44650158ab5d64212eb4eb151e69a2e28cad84450e92f36",
-  "notes": "Message menu: Dismiss is now Clear, and removes both unread and read messages from the hub."
+  "versionCode": 11,
+  "versionName": "1.9",
+  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.9/oberon-1.9.apk",
+  "sha256": "51aa7cfdbca3a9fd5ece5d4edbdd33f72c672b30bad0f28915cfd02f2ede7522",
+  "notes": "The home screen now shows a card when a new version is ready. The Agenda card is renamed Events and shows the next event's name, then how soon it starts."
 }
