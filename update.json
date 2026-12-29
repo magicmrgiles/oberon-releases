@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "1.30",
-  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.30/oberon-1.30.apk",
-  "sha256": "27560c118657d1396a0842d12234f0ccb19aa7caa1bb355236875bdb868046d8",
-  "notes": "Press and hold a message to select several, then mark them read or unread, or clear them."
+  "versionCode": 17,
+  "versionName": "1.31",
+  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.31/oberon-1.31.apk",
+  "sha256": "1fa38eedfc68f6aa3736f7dc983fed5ae808ca7403f80147f1b640c64c673cb1",
+  "notes": "Deleting a note can be undone. Press and hold a task's name in the open Tasks card to edit it. New icons for steps and the What's New card."
 }
