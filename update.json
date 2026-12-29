@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "1.22",
-  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.22/oberon-1.22.apk",
-  "sha256": "e417296b9fa51c7a196324d75c4da0be82ac6e126eafb33d101dea23f3fa13f5",
-  "notes": "Check for updates is in the home press-and-hold menu. All of today's upcoming events show. Shorter times: \"in 3 days\", \"in 20 min\". Stats flip every 10 seconds."
+  "versionCode": 16,
+  "versionName": "1.30",
+  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.30/oberon-1.30.apk",
+  "sha256": "27560c118657d1396a0842d12234f0ccb19aa7caa1bb355236875bdb868046d8",
+  "notes": "Press and hold a message to select several, then mark them read or unread, or clear them."
 }
