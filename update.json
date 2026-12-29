@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "1.9",
-  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.9/oberon-1.9.apk",
-  "sha256": "51aa7cfdbca3a9fd5ece5d4edbdd33f72c672b30bad0f28915cfd02f2ede7522",
-  "notes": "The home screen now shows a card when a new version is ready. The Agenda card is renamed Events and shows the next event's name, then how soon it starts."
+  "versionCode": 12,
+  "versionName": "1.10",
+  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.10/oberon-1.10.apk",
+  "sha256": "64569e601b151b5f698af890273f31a2fca5e3bfc6f661a6e7c5b83dd9067e36",
+  "notes": "Choose your personal and work messaging apps. Step count is back as a stat, and stats now show in full, taking turns when they don't all fit. Notes and Tasks tabs swapped. Tighter app lists, and times on the Events and Tasks cards sit at the right."
 }
