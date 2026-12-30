@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "1.33",
-  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.33/oberon-1.33.apk",
-  "sha256": "33e760e1f6f037654754fd1829a60742d61db79e4e5f2102e8396396d4b41280",
-  "notes": "Mark as read now shows in the message menu for any unread message, including ones you marked unread."
+  "versionCode": 20,
+  "versionName": "1.40",
+  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.40/oberon-1.40.apk",
+  "sha256": "8292017aa0bf28b2e0def80c1093a36676287de75a710330607d1d28c1e87255",
+  "notes": "New light mode colors: cards are solid in your clock color, badges and icons on them use the background color, and buttons are the reverse of cards."
 }
