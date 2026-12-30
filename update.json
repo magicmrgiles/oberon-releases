@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "1.54",
-  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.54/oberon-1.54.apk",
-  "sha256": "82037691c009d40958866b94f0b298f04b9d63d3c8a999fcd7d7553a9375f4b2",
-  "notes": "Accent dots keep their colour on the selected tab. Light theme: car mode art and app pills are easier to see."
+  "versionCode": 27,
+  "versionName": "1.55",
+  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.55/oberon-1.55.apk",
+  "sha256": "a86508bb6a3853f8289b63fe62018d7ff9996d656f227f7b6821a7e54e750c82",
+  "notes": "Sound waves, player buttons and the progress bar stand out on cover art."
 }
