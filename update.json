@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "1.50",
-  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.50/oberon-1.50.apk",
-  "sha256": "6fb674e087e4953c8da67b903b3e0a3d26db35562e113742f70a47ef31290cc1",
-  "notes": "One accent color now sets the whole theme, light and dark. Theme settings have a single hue slider."
+  "versionCode": 23,
+  "versionName": "1.51",
+  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.51/oberon-1.51.apk",
+  "sha256": "d47e854bed3d1dc56b4c165d81551fff3a9c33cf3229becd4581583c48078b52",
+  "notes": "Unread dots stay visible on the selected tab."
 }
