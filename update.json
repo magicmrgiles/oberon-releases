@@ -1,7 +1,7 @@
 {
-  "versionCode": 25,
-  "versionName": "1.53",
-  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.53/oberon-1.53.apk",
-  "sha256": "5d77128e0cb8a19f0cdd55dff56b380f3e4a982f1b9b2e89a7304050fc8f541f",
-  "notes": "The selected tab stands out more in dark mode."
+  "versionCode": 26,
+  "versionName": "1.54",
+  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.54/oberon-1.54.apk",
+  "sha256": "82037691c009d40958866b94f0b298f04b9d63d3c8a999fcd7d7553a9375f4b2",
+  "notes": "Accent dots keep their colour on the selected tab. Light theme: car mode art and app pills are easier to see."
 }
