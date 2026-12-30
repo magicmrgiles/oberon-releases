@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "1.51",
-  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.51/oberon-1.51.apk",
-  "sha256": "d47e854bed3d1dc56b4c165d81551fff3a9c33cf3229becd4581583c48078b52",
-  "notes": "Unread dots stay visible on the selected tab."
+  "versionCode": 24,
+  "versionName": "1.52",
+  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.52/oberon-1.52.apk",
+  "sha256": "68eab0e5736eb12aa85afd97518d36815ac68fe64dedf3fc389642e4fd762c66",
+  "notes": "The light along card edges shows up better in light mode."
 }
