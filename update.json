@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "1.41",
-  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.41/oberon-1.41.apk",
-  "sha256": "418c5a6c4740889d7e1263c5e2ea5cdebc2733ecea212a544a089242ec3587aa",
-  "notes": "Read messages are slightly see-through in light mode, and tab icons no longer disappear while you swipe between tabs."
+  "versionCode": 22,
+  "versionName": "1.50",
+  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.50/oberon-1.50.apk",
+  "sha256": "6fb674e087e4953c8da67b903b3e0a3d26db35562e113742f70a47ef31290cc1",
+  "notes": "One accent color now sets the whole theme, light and dark. Theme settings have a single hue slider."
 }
