@@ -1,7 +1,7 @@
 {
-  "versionCode": 24,
-  "versionName": "1.52",
-  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.52/oberon-1.52.apk",
-  "sha256": "68eab0e5736eb12aa85afd97518d36815ac68fe64dedf3fc389642e4fd762c66",
-  "notes": "The light along card edges shows up better in light mode."
+  "versionCode": 25,
+  "versionName": "1.53",
+  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.53/oberon-1.53.apk",
+  "sha256": "5d77128e0cb8a19f0cdd55dff56b380f3e4a982f1b9b2e89a7304050fc8f541f",
+  "notes": "The selected tab stands out more in dark mode."
 }
