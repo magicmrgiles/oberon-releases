@@ -1,7 +1,7 @@
 {
-  "versionCode": 28,
-  "versionName": "1.56",
-  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.56/oberon-1.56.apk",
-  "sha256": "084a1a7784b4b6734620c920601edf3c38137a636290b17a53b0501e81c2cf3b",
-  "notes": "Car mode: Ask assistant opens your default assistant. Light theme: the maps icon shows in its circle."
+  "versionCode": 29,
+  "versionName": "1.57",
+  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.57/oberon-1.57.apk",
+  "sha256": "b3c215ca12ff13f623529968f601b3b4f41d300c1c69a49dab97e3c1680f0a53",
+  "notes": "Car mode: a new look for the player on album art."
 }
