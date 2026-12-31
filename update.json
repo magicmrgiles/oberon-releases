@@ -1,7 +1,7 @@
 {
-  "versionCode": 29,
-  "versionName": "1.57",
-  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.57/oberon-1.57.apk",
-  "sha256": "b3c215ca12ff13f623529968f601b3b4f41d300c1c69a49dab97e3c1680f0a53",
-  "notes": "Car mode: a new look for the player on album art."
+  "versionCode": 30,
+  "versionName": "1.58",
+  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.58/oberon-1.58.apk",
+  "sha256": "66eed481b80eb90fefdbb68e5f496620347f1710d7e6c54bfe82118416bc79cd",
+  "notes": "Test build: Ask assistant offers 4 methods to open Gemini."
 }
