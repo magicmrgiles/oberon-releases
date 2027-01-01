@@ -1,7 +1,7 @@
 {
-  "versionCode": 30,
-  "versionName": "1.58",
-  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.58/oberon-1.58.apk",
-  "sha256": "66eed481b80eb90fefdbb68e5f496620347f1710d7e6c54bfe82118416bc79cd",
-  "notes": "Test build: Ask assistant offers 4 methods to open Gemini."
+  "versionCode": 31,
+  "versionName": "1.59",
+  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.59/oberon-1.59.apk",
+  "sha256": "f0e05ed7e1cb4ccbdae1fd2160b91ba474ca1b87d5c42b8a7112536883eb64b4",
+  "notes": "Due and event times are now in lowercase."
 }
