@@ -1,7 +1,7 @@
 {
-  "versionCode": 31,
-  "versionName": "1.59",
-  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.59/oberon-1.59.apk",
-  "sha256": "f0e05ed7e1cb4ccbdae1fd2160b91ba474ca1b87d5c42b8a7112536883eb64b4",
-  "notes": "Due and event times are now in lowercase."
+  "versionCode": 32,
+  "versionName": "1.60",
+  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.60/oberon-1.60.apk",
+  "sha256": "432b962f37c7c91a189b1d1e3a84e64d3efab9b6d7bcba9219d52649b423aa5e",
+  "notes": "Repeating tasks show how often you completed them."
 }
