@@ -1,7 +1,7 @@
 {
-  "versionCode": 32,
-  "versionName": "1.60",
-  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.60/oberon-1.60.apk",
-  "sha256": "432b962f37c7c91a189b1d1e3a84e64d3efab9b6d7bcba9219d52649b423aa5e",
-  "notes": "Repeating tasks show how often you completed them."
+  "versionCode": 34,
+  "versionName": "1.62",
+  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.62/oberon-1.62.apk",
+  "sha256": "9e28208fd2adf4dd288b2f8b4d58075a830787c6af71ab20ee387586e7a4b24c",
+  "notes": "The Completed count on a repeating task now includes the one waiting to be done, and is at the bottom of the edit page."
 }
