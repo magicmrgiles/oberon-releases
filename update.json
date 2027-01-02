@@ -1,7 +1,7 @@
 {
-  "versionCode": 37,
-  "versionName": "1.65",
-  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.65/oberon-1.65.apk",
-  "sha256": "7245bc733f05bbe41b91fb5db59db85299f2e466480c8a4278d97830c853894b",
-  "notes": "Messages are now a plain list, like tasks and notes. Block this app works at once when blocking is already on."
+  "versionCode": 38,
+  "versionName": "1.66",
+  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.66/oberon-1.66.apk",
+  "sha256": "1c682b976c81cd32bd8a0a1da516c0080945a07b7f0e9e20340159351fce4f9e",
+  "notes": "Light mode: the reply box on the messages page is now translucent."
 }
