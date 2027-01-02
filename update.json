@@ -1,7 +1,7 @@
 {
-  "versionCode": 35,
-  "versionName": "1.63",
-  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.63/oberon-1.63.apk",
-  "sha256": "2eda1e0b3fe300c86c167d33fddba37ad444f67f7ad90b53c9a5a903e202a570",
-  "notes": "Block this app now explains how to switch blocking on."
+  "versionCode": 37,
+  "versionName": "1.65",
+  "apkUrl": "https://github.com/magicmrgiles/oberon-releases/releases/download/v1.65/oberon-1.65.apk",
+  "sha256": "7245bc733f05bbe41b91fb5db59db85299f2e466480c8a4278d97830c853894b",
+  "notes": "Messages are now a plain list, like tasks and notes. Block this app works at once when blocking is already on."
 }
